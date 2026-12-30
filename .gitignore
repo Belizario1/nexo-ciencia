@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+data/local/
+.venv/
+.env
+experiments/upstream/
+experiments/runtime/
+node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+.env.*
+!.env.example
+*.pem
+*.key

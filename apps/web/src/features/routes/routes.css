@@ -1,0 +1,282 @@
+/* Ruta dentro del panel contextual existente. */
+.explorer-inspector.knowledge-route-panel {
+  width: min(380px, 39%);
+}
+.route-panel-content {
+  padding-top: 12px;
+}
+.route-endpoint {
+  display: flex;
+  gap: 9px;
+  padding: 10px 0;
+  border-bottom: 1px solid #dce1eb;
+}
+.route-endpoint > div {
+  flex: 1;
+  min-width: 0;
+}
+.route-marker {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  background: #e2ebff;
+  color: #2854bc;
+  font-weight: 800;
+}
+.route-marker.destination {
+  background: #fcebdc;
+  color: #925126;
+}
+.route-endpoint strong {
+  font-size: 12px;
+  color: #526079;
+}
+.route-endpoint p {
+  margin: 4px 0;
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.route-endpoint-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.route-endpoint-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 36px;
+  border: 1px solid #cbd5e6;
+  background: white;
+  border-radius: 7px;
+  color: #244eaf;
+  padding: 6px 9px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.route-calculate,
+.route-save {
+  width: 100%;
+  margin: 13px 0;
+}
+.route-comparison h3,
+.route-path-description h3 {
+  font-size: 15px;
+  margin: 12px 0 8px;
+}
+.route-result-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.route-result-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #ccd4e3;
+  background: #fff;
+  color: #1c2d46;
+  border-radius: 9px;
+  padding: 9px;
+  text-align: left;
+  min-width: 0;
+}
+.route-result-option[aria-pressed='true'] {
+  border: 2px solid #285bd4;
+  padding: 8px;
+  background: #edf2ff;
+}
+.route-result-option.dijkstra[aria-pressed='true'] {
+  border-color: #b77438;
+  background: #fff2e5;
+}
+.route-result-option strong {
+  font-size: 15px;
+}
+.route-result-option small {
+  font-size: 11px;
+  margin-top: 3px;
+  color: #53617a;
+}
+.route-result-option dl {
+  margin: 7px 0 0;
+  width: 100%;
+}
+.route-result-option dl > div {
+  display: flex;
+  flex-direction: column;
+  margin: 6px 0 0;
+}
+.route-result-option dt {
+  font-size: 10px;
+  color: #59647a;
+}
+.route-result-option dd {
+  margin: 1px 0;
+  font-size: 13px;
+  font-weight: 750;
+}
+.route-message {
+  background: #e9eef8;
+  color: #2b4268;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin: 10px 0;
+}
+.route-path-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.route-path-node {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 0;
+}
+.route-path-node > span {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #e3ebff;
+  color: #2854bc;
+  flex: none;
+  font-weight: 750;
+  font-size: 11px;
+}
+.route-path-node a {
+  color: #203d80;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.route-path-node > div { display:grid; gap:3px; min-width:0; }
+.route-path-node > div > small { color:#65748d; font-size:10px; }
+.route-path-step {
+  margin-left: 12px;
+  border-left: 2px solid #98b4f3;
+  padding: 4px 0 8px 20px;
+  font-size: 11px;
+}
+.route-path-step small {
+  color: #53617a;
+}
+.route-path-step p {
+  margin: 3px 0;
+}
+.route-algorithm-help {
+  border-top: 1px solid #d4dceb;
+  padding: 12px 0;
+  font-size: 12px;
+  color: #415474;
+}
+.route-algorithm-help summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.route-algorithm-help p {
+  margin: 9px 0;
+}
+.knowledge-card.route-card {
+  outline: 2px solid #73a4ff;
+}
+.knowledge-card.route-card.dijkstra {
+  outline-color: #e8a15f;
+}
+.route-step-badge {
+  display: block;
+  color: #254fa8;
+  font-weight: 800;
+  font-size: 10px;
+  letter-spacing: 0.045em;
+}
+.knowledge-card.central .route-step-badge {
+  color: #d7e5ff;
+}
+.knowledge-card.route-card.dijkstra .route-step-badge {
+  color: #935721;
+}
+.knowledge-card.central.route-card.dijkstra .route-step-badge {
+  color: #ffcb97;
+}
+.knowledge-card.route-card .knowledge-actions {
+  justify-content: flex-end;
+}
+.knowledge-card.route-card:not(.central) .knowledge-content strong {
+  -webkit-line-clamp: 2;
+}
+.explorer-toolbar .route-toggle {
+  white-space: nowrap;
+}
+.route-library-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.route-library-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #d7deea;
+  background: #fff;
+  padding: 12px;
+  border-radius: 9px;
+}
+.route-library-item > div {
+  flex: 1;
+  min-width: 0;
+}
+.route-library-item strong {
+  font-size: 13px;
+  line-height: 1.4;
+  display: block;
+}
+.route-library-item p {
+  font-size: 12px;
+  color: #57657b;
+  margin: 5px 0 0;
+}
+.route-library-item .button {
+  flex: none;
+}
+@media (max-width: 760px) {
+  .explorer-stage:has(.knowledge-route-panel) {
+    height: auto;
+    flex-direction: column;
+  }
+  .explorer-stage:has(.knowledge-route-panel) .explorer-map {
+    flex: none;
+    height: 360px;
+  }
+  .explorer-inspector.knowledge-route-panel {
+    position: relative;
+    width: 100%;
+    height: 310px;
+    flex: none;
+  }
+  .explorer-inspector.knowledge-route-panel.expanded {
+    height: min(520px, 72dvh);
+  }
+  .explorer-toolbar .route-toggle {
+    flex: none;
+  }
+  .explorer-toolbar .route-toggle span {
+    display: none;
+  }
+  .explorer-toolbar .route-toggle svg {
+    width: 19px;
+    height: 19px;
+  }
+  .route-library-item {
+    flex-wrap: wrap;
+  }
+}

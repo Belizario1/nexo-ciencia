@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-22T04:47:10.447Z",
+  "results": [
+    {
+      "name": "leiden-original",
+      "status": "passed",
+      "load_ms": 708,
+      "viewer_status": "Loaded 10 papers.",
+      "canvas": true,
+      "count": 10
+    },
+    {
+      "name": "leiden-adaptado",
+      "status": "passed",
+      "load_ms": 133,
+      "count": 24,
+      "selected": "DEMO-04",
+      "search_matches": 1,
+      "zoom": "passed",
+      "reset": "passed"
+    },
+    {
+      "name": "headstart-original",
+      "status": "passed",
+      "load_ms": 733,
+      "areas": 15,
+      "listEntries": 100,
+      "synthetic": false,
+      "text": "Knowledge Map of digital education\n\n100 most relevant resourcesUntil 9 Jul 2020Resource types More information\n\n Cite\n\nCom­put­er says no: an analy­sis of three dig­i­tal food ed­u"
+    },
+    {
+      "name": "headstart-adaptado",
+      "status": "passed",
+      "load_ms": 261,
+      "areas": 4,
+      "listEntries": 24,
+      "synthetic": true,
+      "text": "Knowledge Map of NEXO · conjunto sintético\n\n24 most relevant resources1 Jan 2020 - 31 Dec 2025Resource typesData quality More information\n\n Cite\n\nSIN­TÉTI­CO · Índice in­ver­tido d",
+      "group_selection_entries": 6
+    }
+  ],
+  "exceptions": []
+}
